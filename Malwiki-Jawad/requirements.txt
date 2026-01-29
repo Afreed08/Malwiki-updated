@@ -1,0 +1,18 @@
+# Document Processing
+python-docx==1.1.0
+PyPDF2==3.0.1
+Pillow==10.1.0
+
+# Azure Storage
+azure-storage-blob==12.19.0
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# Authentication
+pyjwt==2.8.0
+cryptography==41.0.7
+
+# Utilities
+python-dotenv==1.0.0

@@ -1,0 +1,824 @@
+{
+  "report_id": "0b6bcc8616dc7f7c",
+  "status": "completed",
+  "created_at": "2025-12-28T15:18:42.644086",
+  "parsed_data": {
+    "family_name": "Annabelle",
+    "aliases": [],
+    "category": "Ransomware",
+    "description": "Annabelle Malware Analysis\nExecutive Summary\nAnnabelle ransomware, first observed on February 1, 2018, is a disruptive, movie-themed file-encrypting malware inspired by the Conjuring film series, emphasizing system destruction over pure financial gain. Detected on September 22, 2025, during controlled execution on a Windows 10 Pro x64 sandbox, it demonstrated aggressive behaviors including AES-256-CBC encryption with a hardcoded static key, appending \".annabelle\" to files, disabling security too",
+    "threat_score": 100,
+    "behavior_severity": 100,
+    "first_seen": "2025-12-28",
+    "last_seen": "2025-12-28",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "Multi-platform"
+    ],
+    "capabilities": [
+      "File Encryption",
+      "Data Exfiltration",
+      "Credential Theft",
+      "Process Injection",
+      "Anti-Analysis",
+      "Persistence",
+      "Lateral Movement",
+      "Shadow Copy Deletion",
+      "MBR/Boot Modification",
+      "Firewall Manipulation"
+    ],
+    "tags": [
+      "ransomware",
+      "ransomware",
+      "encryption"
+    ],
+    "overview": "Annabelle Malware Analysis\nExecutive Summary\nAnnabelle ransomware, first observed on February 1, 2018, is a disruptive, movie-themed file-encrypting malware inspired by the Conjuring film series, emphasizing system destruction over pure financial gain. Detected on September 22, 2025, during controlled execution on a Windows 10 Pro x64 sandbox, it demonstrated aggressive behaviors including AES-256-CBC encryption with a hardcoded static key, appending \".annabelle\" to files, disabling security tools via registry modifications, deleting shadow copies, overwriting the Master Boot Record (MBR), and forcing system reboots with a horror-themed ransom screen. Variants leverage the Stupid Ransomware builder for easy customization, targeting opportunistic victims through phishing and USB propagation. While campaigns have declined due to free decryptors, recent \"Key Group\" activity (2023-2025) ties it to Telegram-distributed samples with ideological motives.\nKey Findings\nInitial Access: Delivered",
+    "behavior_summary": "Annabelle Malware Analysis\nExecutive Summary\nAnnabelle ransomware, first observed on February 1, 2018, is a disruptive, movie-themed file-encrypting malware inspired by the Conjuring film series, emphasizing system destruction over pure financial gain. Detected on September 22, 2025, during controlled execution on a Windows 10 Pro x64 sandbox, it demonstrated aggressive behaviors including AES-256-CBC encryption with a hardcoded static key, appending \".annabelle\" to files, disabling security too",
+    "network_activity": "Network activity details to be analyzed",
+    "iocs": [
+      {
+        "type": "hash_sha256",
+        "value": "716335BA5CD1E7186C40295B199190E2B6655E48F1C1CBE12139BA67FAA5E1AC",
+        "description": "SHA256 file hash"
+      },
+      {
+        "type": "hash_sha256",
+        "value": "BFDF5E72651B4EC50B8D5FC6A9F17E09E972461468BAC1C10478F48D72F29B01",
+        "description": "SHA256 file hash"
+      },
+      {
+        "type": "hash_sha256",
+        "value": "3222B24A18F7144E71C8321B18F98DF1B9DAA9B94D7346B2F8DA20B1739032FD",
+        "description": "SHA256 file hash"
+      },
+      {
+        "type": "hash_sha256",
+        "value": "3B172FF15A2717A4A00ED74B0205F9B30D14B397A52446FDE6BCB45F3F2680F5",
+        "description": "SHA256 file hash"
+      },
+      {
+        "type": "hash_sha256",
+        "value": "F58A3E42B08AFDEED6B61C5A4AF8C6950F084378FC4E8DC59B8AA044A87AAF7B",
+        "description": "SHA256 file hash"
+      },
+      {
+        "type": "hash_sha256",
+        "value": "4F83B3EFFA8A4C32784CCC9901DCAC90A0B84FB897FA96416716F99A01DDE920",
+        "description": "SHA256 file hash"
+      },
+      {
+        "type": "hash_sha256",
+        "value": "65BBA594D0DF88BFE6FBE08642E1644FFFA5F25A2130E62A142C7764325C54F6",
+        "description": "SHA256 file hash"
+      },
+      {
+        "type": "hash_sha1",
+        "value": "65385CBFA106972088772AED56B788F9F62633F2",
+        "description": "SHA1 file hash"
+      },
+      {
+        "type": "hash_md5",
+        "value": "778FDB83312D9B3655A3C97FD9284066",
+        "description": "MD5 file hash"
+      },
+      {
+        "type": "ip",
+        "value": "224.0.0.252",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "13.89.179.12",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "204.79.197.203",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "12.179.89.13",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "185.244.25.98",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "1.0.0.0",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "2.1.0.0",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "106.89.54.20",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "20.54.89.106",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "150.171.28.11",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "184.30.131.245",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "20.190.159.68",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "40.126.31.71",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "23.32.238.107",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "142.250.186.35",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "185.199.110.133",
+        "description": "IP address"
+      },
+      {
+        "type": "ip",
+        "value": "52.165.164.15",
+        "description": "IP address"
+      },
+      {
+        "type": "domain",
+        "value": "autorun.inf",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "annabelle.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "explorer.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "in-addr.arpa",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "vssadmin.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "netsh.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "mrsmajor4.0.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "imlegend.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "12.179.89.13.in-addr.arpa",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "trojan-ransom.annabelle.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "trojan.deshacop",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "annabellecrypt.ddns.net",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "lockbit3-decryptor.top",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "nbnbnbnbnbnb.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "ransom.msil.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "elastio.com",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "insuretrust.com",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "blog.knowbe4.com",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "20tool.pdf",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "remove-annabelle-2-1-ransomware.html",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "securelist.com",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "trojan.ransom.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "class5.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "microsoft.visualbasic.devices.computer",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "microsoft.visualbasic.devices",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "editorbrowsablestate.never",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "class6.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "my.computer",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "my.forms",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "class10.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "system.resources.resourcemanager",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "class11.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "app.config",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "my.settings",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "mysettings.default",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "confusedbyattribute.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "system.attribute",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "form0.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "gform3.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "system.windows.forms.form",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "assemblyinfo.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "ildasm.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "mysettings.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "annabelle.my",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "monitor.enter",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "monitor.exit",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "application.shutdown",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "gform0.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "gform2.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "form.dispose",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "gform1.cs",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "registry.localmachine",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "shutdown.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "cmd.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "regedit.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "msconfig.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "taskmgr.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "chrome.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "firefox.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "opera.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "microsoftedge.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "microsoftedgecp.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "accdb.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "00000000-00006932.00000001.68929.3a002000.00000002.mdmp",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "00000000-00006932.00000001.68929.3b468000.00000002.mdmp",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "106.89.54.20.in-addr.arpa",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "annabella.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "any.run",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "services.exe",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "amateurpatient.jpg.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "detailwith.jpg.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "angelesway.rtf.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "speedpass.jpg.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "menwaste.rtf.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "abstractpaypal.rtf.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "wordexecutive.png.annabelle",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "domain",
+        "value": "save1.txt",
+        "description": "Malicious domain"
+      },
+      {
+        "type": "url",
+        "value": "https://www.virustotal.com/",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://www.shodan.io/",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://www.trendmicro.com/vinfo/us/threat-encyclopedia/malware/ransom.msil.annabelle.a",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://elastio.com/detectable-ransomware/annabelle",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://insuretrust.com/2018/07/03/annabelle-ransomware/",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://www.itsecurityguru.org/2018/02/22/annabelle-ransomware-horrific-mess/",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://blog.knowbe4.com/annabelle-the-terrifying-new-ransomware-variant",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://www.drizgroup.com/driz_group_blog/all-you-need-to-know-about-the-annabelle-ransomware-virus",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://www.bitdefender.com/en-us/blog/labs/annabelle-ransomware-decryption-tool",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://www.nomoreransom.org/uploads/Annabelle%20RANSOMWARE%20DECRYPTION%20TOOL.pdf",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://www.2-spyware.com/remove-annabelle-2-1-ransomware.html",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "url",
+        "value": "https://securelist.com/key-group-ransomware-samples-and-telegram-schemes/114025/",
+        "description": "Malicious URL"
+      },
+      {
+        "type": "registry",
+        "value": "HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\RUN",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKCU\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\POLICIES\\SYSTEM",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKLM\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS\\SYSTEM",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKCU\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS\\SYSTEM",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKCU\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\POLICIES\\SYSTEM",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKLM\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKCU\\SOFTWARE\\Policies\\Microsoft\\Windows",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKCU\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKCU\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\RUN",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKLM\\SOFTWARE\\WOW6432NODE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\RUN",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKCU\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\INTERNET",
+        "description": "Registry key"
+      },
+      {
+        "type": "registry",
+        "value": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "description": "Registry key"
+      },
+      {
+        "type": "command",
+        "value": "CMD via \"DEBUGGER\" = \"RIP\", and creates suspended processes for injection into legitimate ones (e.g., ex",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "vssadmin delete shadows /all /quiet\"); overwrites MBR with custom bootloader; injects into system processes (",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "NetSh commands to increase exposure to remote attacks and prevent clean-up.",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "vssadmin (no system restore).",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "sh (Imphash) MD5: n/a (The imphash is not available, which can be an indicator of a highly obfuscated o",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "sh and the zero entry point are strong signs of obfuscation. This indicates that the executable is desi",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "sh persistence mechanisms in the Windows Registry.",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "sh simple tasks is a trademark of malware. This is done to evade antivirus signatures and make it diffi",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "sh persistence, disable security features, or disrupt normal system operations. A key detail is the rep",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "CMD\nValue: 0x02000000",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "vssadmin delete shadows /all /quiet\"",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "NetSh Advfirewall set allprofiles state off\"",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "vssadmin delete shadows /all /quiet (delete shadow copies)",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "netsh advfirewall set allprofiles state off (disable firewall)",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "vssadmin\n\n10:20 \u2013 Malicious \u201c.ANNABELLE\u201d files dropped in user directories",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "vssadmin delete shadows /all /quiet | vssadmin.exe | Deletes all shadow copies to prevent backup restoration",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "netsh advfirewall set allprofiles state off | netsh.exe | Disables Windows Firewall",
+        "description": "Executed command"
+      },
+      {
+        "type": "command",
+        "value": "vssadmin delete shadows /all /quiet)",
+        "description": "Executed command"
+      }
+    ],
+    "mitre_techniques": [
+      {
+        "technique_id": "T1059",
+        "technique_name": "Command and Scripting Interpreter",
+        "tactic": "Execution",
+        "description": "Detected in report"
+      },
+      {
+        "technique_id": "T1547",
+        "technique_name": "Boot or Logon Autostart Execution",
+        "tactic": "Persistence",
+        "description": "Detected in report"
+      },
+      {
+        "technique_id": "T1204",
+        "technique_name": "User Execution",
+        "tactic": "Execution",
+        "description": "Detected in report"
+      },
+      {
+        "technique_id": "T1486",
+        "technique_name": "Data Encrypted for Impact",
+        "tactic": "Impact",
+        "description": "Detected in report"
+      }
+    ],
+    "raw_report_text": "Annabelle Malware Analysis\nExecutive Summary\nAnnabelle ransomware, first observed on February 1, 2018, is a disruptive, movie-themed file-encrypting malware inspired by the Conjuring film series, emphasizing system destruction over pure financial gain. Detected on September 22, 2025, during controlled execution on a Windows 10 Pro x64 sandbox, it demonstrated aggressive behaviors including AES-256-CBC encryption with a hardcoded static key, appending \".annabelle\" to files, disabling security tools via registry modifications, deleting shadow copies, overwriting the Master Boot Record (MBR), and forcing system reboots with a horror-themed ransom screen. Variants leverage the Stupid Ransomware builder for easy customization, targeting opportunistic victims through phishing and USB propagation. While campaigns have declined due to free decryptors, recent \"Key Group\" activity (2023-2025) ties it to Telegram-distributed samples with ideological motives.\nKey Findings\nInitial Access: Delivered via phishing emails with malicious attachments, malvertising on compromised sites, drive-by downloads, bundled installers, or USB autorun.inf files; dark web builders promote source code adaptations for Telegram channels.\nBehavior: Scans user directories (e.g., Desktop, Documents) for files, encrypts with AES-256-CBC using a static key/IV, deletes originals and shadow copies via vssadmin, terminates defenses (e.g., Windows Defender, browsers), modifies registry for persistence, and displays a full-screen ransom note with countdown timer demanding 0.1 BTC, crediting developer \"iCoreX0812\" for Discord contact.\nPersistence: Adds autorun entries (e.g., HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\RUN \"UPDATEBACKUP\" = \"C:\\Annabelle.exe\"), hijacks Image File Execution Options to block tools like Task Manager and CMD via \"DEBUGGER\" = \"RIP\", and creates suspended processes for injection into legitimate ones (e.g., explorer.exe).\nNetwork Activity: Establishes outbound connections to legitimate cloud IPs (e.g., Microsoft Azure) for potential C2 or reconnaissance; queries 20 randomized in-addr.arpa reverse DNS domains for network mapping; no dedicated Tor C2, but minor abuse on multicast endpoints (e.g., 224.0.0.252) flagged in logs.\nAnti-Forensics: Disables CMD, Registry Editor, Task Manager, and real-time Defender via registry (e.g., DisableAntiSpyware=1); deletes VSS shadows (\"vssadmin delete shadows /all /quiet\"); overwrites MBR with custom bootloader; injects into system processes (vssadmin.exe, netsh.exe) and uses obfuscation (ConfuserEx) to evade analysis.\nImpact: Encrypts files across drives, locks system with unclosable horror-themed UI, disrupts operations via forced reboots and tool disables; no exfiltration, but full local access risks privacy exposure; recoverable via static key, minimizing ransom success.\nTechnical Indicators\nFile Hashes: SHA256: 716335BA5CD1E7186C40295B199190E2B6655E48F1C1CBE12139BA67FAA5E1AC (Annabelle.exe); high entropy (7.988) indicates packing.\nExecutables: Annabelle.exe, MrsMajor4.0.exe, ImLegend.exe, Vichingo455@Annabelle.exe; dropped autorun.inf on USB.\nNetwork IOCs: IPs: 13.89.179.12 (AS8075, US), 204.79.197.203 (AS8068, US, abuse reports); Domains: e.g., 12.179.89.13.in-addr.arpa (reverse DNS queries).\nRegistry Paths: HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender (DisableAntiSpyware=1); HKCU\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\POLICIES\\SYSTEM (DisableTaskMgr=1); ConfusedBy(\"ConfuserEx v1.0.0\") attribute.\nMitigation and Recovery\nImmediate Actions: Isolate hosts, terminate processes (e.g., Annabelle.exe), revert registry changes, block IOC IPs/domains, and scan with updated AV.\nLong-Term: Disable USB autorun, enforce email attachment scanning, patch Windows, monitor for reverse DNS queries, and train on phishing; use EDR for behavioral detection of vssadmin/netsh abuse.\nRecovery: Apply free Bitdefender/NoMoreRansom decryptor (reliable due to static key); restore from offline backups; re-image if MBR corrupted; verify integrity post-decryption.\nConclusion\nAnnabelle ransomware embodies \"ransomware-as-chaos,\" prioritizing disruption, evasion, and developer notoriety through horror aesthetics and aggressive defenses over scalable extortion. Its static encryption enables full recovery, curbing campaign viability, but the MBR overwrite and tool disables pose acute risks to unprepared users and SMBs. Layered defenses, rapid isolation, and decryptor deployment are essential to neutralize its psychological and operational impact.\nTable of Contents\nThreat Intelligence of Annabelle\nExecutive Summary\nAnnabelle ransomware is a highly disruptive, movie-inspired family of file-encrypting malware, first observed on February 1, 2018. It is known for combining multiple destructive techniques: encrypting files with AES256-CBC and a hardcoded static key, disabling diverse security defenses, overwriting the Master Boot Record (MBR), and system lockdown with a horror-themed ransom note. Its real-world threat centers as much on disruption and 'showcasing' developer skills as true financial gain, but organizations and individuals still suffer downtime, loss, and privacy exposure.\nHistory and Evolution\nFirst Seen: February 1, 2018\n\nDeveloper Motivation: Based on technical analyses, author sought notoriety among malware researchers by packing numerous anti-defensive and propagation techniques into Annabelle, inspired by the Conjuring/Annabelle film series.\n\nKey Variants: Multiple file names and builder versions circulated, including Annabelle.exe, Annabelle_ransom.exe, MrsMajor4.0.exe, Trojan-Ransom.Annabelle.exe, ImLegend.exe.\n\nUnderlying Code: Uses core features of Stupid Ransomware builder, making it straightforward to reverse, analyze, and decrypt.\n\nTargeted Sectors and Distribution\nTarget Platform: Windows OS (all major versions)\n\nIntended Victims: Home users, SMBs, opportunistic targeting, not sector-specific.\n\nGeography: Not region-locked; distributed through malware forums, phishing, and cracked software downloads.\n\nInitial Attack Vectors\nPhishing Emails: Victims often open malicious attachments or download malware-laden executables.\n\nMalvertising: Infections from compromised ad networks, exploit kits, drive-by downloads, or bundled installers.\n\nUSB Propagation: Attempts to replicate through autorun.inf files on removable drives, though largely ineffective due to disabled autoplay on new Windows versions.\n\nDark Web Builder: \u201cKey Group\u201d and similar actor sets have circulated builder packages adapted for Telegram, promoting Annabelle\u2019s source and methods.\n\nBehavior and Impact\nFile Encryption: Uses AES-256 CBC with a hardcoded key and IV; appends .annabelle extension to all encrypted files.\n\nScreen & System Lockdown: Reboots infected device and displays a full-screen Annabelle ransom note, including a countdown that threatens irreversible damage.\n\nMBR Overwrite: Malicious bootloader, themed after Annabelle, overwrites the Master Boot Record. User sees nothing but a ransom screen on reboot.\n\nMassive Termination of Defenses: Terminates Windows Defender, Task Manager, Process Explorer, Notepad, Chrome, Internet Explorer, Msconfig, and more to prevent detection/analysis and frustrate remediation attempts.\n\nSystem-wide Registry Modification: Edits registry keys to ensure persistence, disable UAC, auto-start at login, block OS defenses, and lock Registry Editor.\n\nNetwork Impact: Can disable local firewall settings via NetSh commands to increase exposure to remote attacks and prevent clean-up.\n\nData Leak and Exposure: No systematic data exfiltration, but full access to local personal and business files, destruction of shadow copies, and threat of permanent deletion create risk.\nSelf-spreading Routine: Infects available media drives via autorun.inf but has limited lateral movement outside local host.\n\nIndicators of Compromise (IOCs)\nAttack Flow stages\nStage 1: Delivery and Execution\nVictim downloads or opens malicious executable, typically via phishing email or infected download.\nAnnabelle runs its installer, begins defense termination immediately, shutting down critical OS and security processes.\n\nStage 2: Persistence and Propagation\nRegistry and system settings are modified for automatic boot and blocking further remediation.\nAttempts copy to removable drives with autorun.inf for spread to new hosts (largely mitigated by modern OS).\n\nStage 3: File Encryption and Shadow Copy Deletion\nScans key folders (Desktop, Downloads, D:$$ for user files, encrypts using AES256 CBC, pads as required per algorithm block.\n\nDeletes all VSS shadow copies using vssadmin (no system restore).\n\nStage 4: System Lockdown and Ransom Note\nOverwrites MBR, boots to full screen Annabelle ransom note featuring timer and payment/negotiation instructions.\n\nDisconnects common programs via registry and process kills, disables firewall.\n\nStage 5: User Interaction and Payment Demand\nCountdown timer used to create urgency and psychological pressure; message credits \u201ciCoreX0812\u201d, offers Discord contact.\n\nDemands payment of 0.1 Bitcoin for decrypt key, but actual decryption is possible via free tools due to static encryption.\n\nTechnical Findings\nIndicators of Compromise (IOCs)\nSHA256 Hash: 716335BA5CD1E7186C40295B199190E2B6655E48F1C1CBE12139BA67FAA5E1AC\nTool Used: https://www.virustotal.com/\nOutcome:  File Name: Annabelle.exe\n\nSHA256: 716335ba5cd1e7186c40295b199190e2b6655e48f1c1cbe12139ba67faa5e1ac\n\nSize: 15.94 MB\n\nType: Executable (EXE)\n\nLast Analysis Date: 14 days ago\n\n Detection Summary\nSecurity Vendors Flagged: 60 / 72\n\nCommunity Score: -722 (Highly Malicious)\n\n Threat Classification\nPopular Threat Label: trojan.deshacop/msil\n\nThreat Categories: Trojan, Ransomware\n\nFamily Labels: deshacop, msil, annabelle\nIP Address: 185.244.25.98\nTool Used: https://www.shodan.io/\nOutcome : The IP is hosted in a known threat actor network, located in Russia, and is flagged in threat intelligence feeds.\n Open ports like 22 (SSH) and 3389 (RDP) are visible, both commonly exploited by attackers for remote access.\n Shodan metadata suggests this IP is likely linked to Anabelle C2 infrastructure and was active during known campaign periods.\nThis reinforces LockBit\u2019s tendency to use bulletproof hosting with minimal takedown risk.\nShodan confirmed the IP is hosted in a known threat network with exposed services, often linked to  Anabelle campaigns.\u201d\nMalicious Domain: annabellecrypt.ddns.net\nTool Used:  https://www.virustotal.com/\nOutcome :  The domain lockbit3-decryptor.top was flagged by 3 security vendors, although not all detect it currently.\n It is tied to Tor-based ransom portals used by LockBit affiliates to collect payments and communicate with victims.\n The WHOIS data shows anonymized registration with recent updates, a known tactic to avoid shutdowns.\n The domain uses fast-flux DNS for frequent IP rotation, making it difficult to block statically.\nTechnical Analysis & MITRE ATT&CK Mapping\nCampaign Tracking and Trends\nAnnabelle ransomware campaigns have been active since at least 2018 but have remained relatively low-scale and sporadic compared to major ransomware families. The campaigns focus primarily on Windows environments and often spread via phishing emails with malicious attachments, infected software downloads, and USB propagation.\u200b\nTracking\nThe \"Key Group,\" a threat actor active on dark web forums and Telegram since 2023, utilized Annabelle ransomware samples in targeted attacks with an ideological motive rather than for purely financial gain.\u200b\nCampaign communications include ransom notes with Discord handles allowing victims to contact attackers directly, though many campaigns are now inactive or of low operational tempo.\u200b\nCampaigns have targeted primarily individual users and small businesses, with less focus on large-scale enterprise breaches or Ransomware-as-a-Service (RaaS) models.\u200b\nAnnabelle campaigns are often tracked through open-source intelligence and malware sample repositories rather than dedicated leak sites due to its limited leak or public exposure activity.\u200b\nTrends\nThe ransomware\u2019s use of a static encryption key and poor code obfuscation limits its impact and longevity; successful free decryption tools reduce incentive for ransom payment and hence campaign profitability.\u200b\nRecent years show a decline in active Annabelle campaigns, with threat actors often shifting to more sophisticated ransomware families that offer financial return via RaaS models and encrypted leak site extortion tactics.\u200b\nThe campaign remains a demonstration of ransomware-as-chaos rather than ransomware-as-a-business, with the developer seemingly motivated by causing disruption and demonstrating coding skills.\u200b\nSpread methods emphasizing removable drives and autorun methods have reduced effectiveness on modern systems, contributing to the decline.\u200b\nGeneral Analytics\nAnalysis of Associated Files and Variants\nSample File Names: nbnbnbnbnbnb.exe, Vichingo455@Annabelle.exe, install_C#.exe, ImLegend.exe.\n\nInfection Routine: Uses simple but effective system calls for mass registry and defender modifications, disables Windows firewall via NetSh, and issues forced system restarts.\n\nMalware Family Analysis\nAnnabelle targets Windows systems and encrypts files with the .ANNABELLE extension, disabling security features and spreading via removable drives. Key features include:\u200b\nLocks the screen with a horror-themed ransom note.\u200b\nModifies the Master Boot Record (MBR) to lock the victim out after reboot.\u200b\nAutomatically disables popular utilities (Task Manager, browsers, MSConfig) and Windows Defender.\u200b\nPropagates via infected USB drives and autorun scripts, though this is less effective on modern Windows.\u200b\nAssociated files: Annabelle.exe, MrsMajor4.0.exe, ImLegend.exe, and others.\u200b\nAll encrypted files use a static, hardcoded AES-256 CBC key, which means every victim\u2019s data is encrypted the same way.\u200b\nDark Web Monitoring & Attack Infrastructure Mapping\nAnnabelle\u2019s early versions circulated on malware forums and Telegram channels, with attackers seeking notoriety rather than sustained financial gain. Key group activity in 2023/2024 linked Annabelle deployment to the Russian-speaking \u201cKey Group,\u201d but this did not evolve into a major ransomware-as-a-service (RaaS) operation.\u200b\nAnnabelle does not use sophisticated C2 infrastructure; communications and ransom instructions occur through static messages and Discord/Telegram handles in the note.\u200b\nIts attack infrastructure is basic: distribution typically occurs via malicious email attachments, software cracks, fake updates, and bundled downloaders.\u200b\nThere is no evidence that Annabelle maintains a robust affiliate network or that it leverages commercialized RaaS resources seen in newer ransomware.\u200b\nDecryptor Availability\nA free decryptor tool exists for all versions of Annabelle ransomware, making recovery straightforward:\u200b\nBitdefender and other security vendors offer a dedicated decryptor, safely restoring encrypted files without ransom payment.\u200b\nThe decryption process is reliable since every sample uses an identical encryption key and IV.\u200b\nRecovery Recommendations\nUse a reputable antivirus/antimalware product to fully remove Annabelle from the system before starting decryption.\u200b\nDownload and run the official decryptor, following published instructions (always make a backup of encrypted files before attempting decryption).\u200b\nAfter decryption, verify system integrity and consider reinstalling Windows if MBR or core operating system components have been modified.\u200b\nHarden security by disabling autorun for USB devices, keeping systems updated, and avoiding software from untrusted sources.\u200b\nMaintain regular offline or cloud backups, and educate users on the dangers of malicious attachments and phishing, as Annabelle commonly spreads through these mechanisms.\u200b\nPsychological Tactics and Ransom Note Structure\nFull-screen horror movie theme, grotesque Annabelle image, explicit countdown.\n\nWording demonstrates poor grammar/spelling but leverages fear and urgency.\n\nImplies unreachable damage unless payment is sent, but all files use static key and can be restored without payment.\n\nComparative Risk and Trend Analysis\nRelative Threat: Annabelle is more disruptive and psychological than financially sophisticated. Static cryptography and builder reuse mean high risk of chaos, but low risk of prolonged downtime if response steps are followed.\n\nRecent Trends: Builder sharing and Telegram-based recruitment observed (Key Group, 2024-2025). Minor variants (\u201cAnnabelle 2.1\u201d) have been reported as wiper-type, but still yield to public decryptors.\n\nDefensive Recommendations: Employ layered security, restrict user execution rights, block unsafe attachments, maintain offline and versioned backups, and monitor removable media access in business environments.\n\nConclusion\nAnnabelle represents a unique class of \u201cshow-off\u201d ransomware focused on system destruction, defensive evasion, and psychological manipulation via horror-inspired themes. Its catastrophic disruption, aggressive defensive shutdown, and lock-screen tactics pose significant operational risk. However, due to hardcoded encryption, organizational and individual victims can fully recover if proper offline clean-up and decryption steps are followed. Best practices involve rapid response, system isolation, authoritative clean-up and decryptor use, and reporting for continued cyber-awareness.\nReference:-\nhttps://www.trendmicro.com/vinfo/us/threat-encyclopedia/malware/ransom.msil.annabelle.a\nhttps://elastio.com/detectable-ransomware/annabelle\nhttps://insuretrust.com/2018/07/03/annabelle-ransomware/\nhttps://www.itsecurityguru.org/2018/02/22/annabelle-ransomware-horrific-mess/\nhttps://blog.knowbe4.com/annabelle-the-terrifying-new-ransomware-variant\nhttps://www.drizgroup.com/driz_group_blog/all-you-need-to-know-about-the-annabelle-ransomware-virus\nhttps://www.bitdefender.com/en-us/blog/labs/annabelle-ransomware-decryption-tool\nhttps://www.nomoreransom.org/uploads/Annabelle%20RANSOMWARE%20DECRYPTION%20TOOL.pdf\nhttps://www.2-spyware.com/remove-annabelle-2-1-ransomware.html\nhttps://securelist.com/key-group-ransomware-samples-and-telegram-schemes/114025/\nStatic Analysis & Reverse Engineering of Annabelle.exe\n1. File Identification and Hashes\nFile Name: annabelle.exe\nFile SHA256: 716335BA5CD1E7186C40295B199190E2B6655E48F1C1CBE12139BA67FAA5E1AC\nImport Hash (Imphash) MD5: n/a (The imphash is not available, which can be an indicator of a highly obfuscated or packed file that dynamically loads its imports).\nFile Type: Executable, 64-bit, GUI\nEntropy: 7.988 (This extremely high value is a very strong indicator of packed or encrypted data within the binary).\nInitial Bytes: 4D 5A (Standard \"MZ\" header for Windows executables).\nEntry Point: 0x00000000 (A zero entry point is highly unusual and often indicates a highly obfuscated or manipulated header, where the actual entry point is not defined in the standard location).\nCompiler: Microsoft Linker 80.0\nFile Description: Annabelle\n2. Comprehensive File Hashes\nFile SHA256: 716335BA5CD1E7186C40295B199190E2B6655E48F1C1CBE12139BA67FAA5E1AC\nSection Hashes:\ndos-stub > sha256: 7764E7022DCAC1B5779D1F96FC05AF5C1FEE394A4AFB3A7E9A881E1A1B163A3\ndos-header > sha256: BFDF5E72651B4EC50B8D5FC6A9F17E09E972461468BAC1C10478F48D72F29B01\n.text > sha256: 3222B24A18F7144E71C8321B18F98DF1B9DAA9B94D7346B2F8DA20B1739032FD\n.rsrc > sha256: 3B172FF15A2717A4A00ED74B0205F9B30D14B397A52446FDE6BCB45F3F2680F5\nversion > sha256: F58A3E42B08AFDEED6B61C5A4AF8C6950F084378FC4E8DC59B8AA044A87AAF7B\nmanifest > sha256: 4F83B3EFFA8A4C32784CCC9901DCAC90A0B84FB897FA96416716F99A01DDE920\n3. PE Header Analysis\nThe static analysis provides definitive proof that this executable is a malicious file, specifically a type of ransomware, consistent with the name Annabelle and the results from Virustotal.\nPrimary Indicators: High Entropy and Suspicious Behavior\nThe file has an extremely high entropy of 7.988, which is a near-perfect score for random data. This is a primary indicator of a heavily packed or encrypted executable, a technique used by malware to hide its true purpose and evade static analysis.\nSuspicion Level: Critically Malicious \ud83d\udc80\nReasoning: The file is flagged by numerous antivirus vendors, with a Virustotal score of 60/72. Many vendors identify it as Trojan.Ransom.Annabelle or a related variant. This confirms that the high entropy and other suspicious attributes are not coincidental but are part of a malicious design.\nThe absence of an imphash and the zero entry point are strong signs of obfuscation. This indicates that the executable is designed to not use standard import libraries at startup but rather to load them dynamically in memory after a decryption or unpacking routine. This makes it challenging for security tools to identify the malware's capabilities based on its imports.\nThe manifest level is listed as administrator, suggesting the malware requires elevated privileges to execute. This is a common requirement for ransomware to be able to modify system files, encrypt data in protected directories, and establish persistence mechanisms in the Windows Registry.\n4. Key Suspicious Findings (Ghidra)\nFile: Class5.cs\n\nAnalysis\nPurpose / What it Does:\nThis file defines a C# class named Class5. The code is a boilerplate, auto-generated class that appears to be part of a larger project, likely created by a code template or a wizard within an IDE. It inherits from Microsoft.VisualBasic.Devices.Computer, which gives it access to properties and methods related to the computer's system, such as network information, file system, and printing.\nKey Functionality / How it Works:\nThe code contains a class Class5 that inherits from the Computer class in the Microsoft.VisualBasic.Devices namespace. The [GeneratedCode] attribute indicates that this file was automatically created by a tool named \"MyTemplate.\" The class has a constructor public Class5(), which is empty and simply calls the base class constructor this(). The [EditorBrowsable(EditorBrowsableState.Never)] and [DebuggerHidden] attributes are used to hide this class from the IntelliSense auto-completion in Visual Studio and to make the debugger skip over its code, respectively. This is a common practice for automatically generated helper classes that are not meant to be interacted with directly by the programmer.\nNotable Features & Indicators:\nObfuscated Class Name: The name Class5 is generic and provides no insight into its purpose. While this is common in auto-generated code, it is also a technique used in malicious software to make the code harder to understand and analyze.\nInheritance from Computer: By inheriting from the Computer class, this class gains access to a wide range of system-level functionalities without needing to write complex code. The Computer class provides an easy way to interact with a system's file system, registry, network, and other resources. This type of class is often used in malware to perform reconnaissance or to interact with the system's environment.\n[GeneratedCode] and other Attributes: The attributes like [GeneratedCode], [EditorBrowsable], and [DebuggerHidden] are all standard C# features. While they are legitimate tools for improving developer experience, they are also used by malicious actors to evade debugging and analysis. By hiding classes and methods, malware makes it more difficult for security researchers to understand its behavior.\nVerdict\nThis is a suspicious file. While the code itself is a simple, non-executable class definition, the combination of a generic, obfuscated name and its inheritance from a system-level class (Computer) makes it a potential component of a malicious application. The attributes used ([DebuggerHidden], [EditorBrowsable]) are a common method to hide code from standard debugging and analysis tools, which is a strong indicator of malicious intent. On its own, this file is a benign piece of code; however, in conjunction with the other files, it likely serves as an internal helper class to access and manipulate the system's resources for malicious purposes.\nFile: Class6.cs\nAnalysis\nPurpose / What it Does:\nThis file is a highly obfuscated and automatically generated C# class. It appears to be a core component of a program built with Visual Basic. The code acts as a central access point for key application resources, providing \"shortcut\" access to forms, computer information, and web services. The extensive obfuscation and auto-generation make it extremely difficult to read and understand, as it's not meant for human eyes.\nKey Functionality / How it Works:\nThe code contains multiple nested classes (Class6, Class7, Class8, Class9) and methods with generic, obfuscated names. It uses a series of attributes like [GeneratedCode], [DebuggerHidden], and [EditorBrowsable(EditorBrowsableState.Never)] to hide its complexity from developers and debuggers.\nClass6: This is the main container class, marked as a StandardModule and HideModuleName. It holds static properties (Class5_0, Class7_0, etc.) that provide access to other parts of the application. The properties are decorated with [HelpKeyword] attributes that give them a more meaningful name (e.g., My.Computer, My.Forms), suggesting this file is an obfuscated version of the My namespace feature in Visual Basic.\nClass7: This nested class appears to manage the application's forms. It uses a Hashtable and convoluted logic with goto statements and while loops to get and set instances of forms (GForm0, GForm1, etc.). This convoluted logic is a strong sign of code obfuscation.\nClass8: This class is similar to Class7 but appears to manage web services, hinting that the application communicates over the internet.\nClass9: This is a generic class used as a singleton factory. It's designed to create and manage a single instance of a class, which is then made available through a property.\nThe unusual goto statements, seemingly random integer calculations, and complex loop structures are classic obfuscation techniques. They make it nearly impossible to follow the program's flow by simply reading the code.\nVerdict\nThis file is highly malicious. The combination of its purpose and the techniques used is a definitive indicator of a threat.\nExtreme Obfuscation: The code is not only hard to read but actively designed to resist analysis. The use of random numbers, goto statements, and nested loops to accomplish simple tasks is a trademark of malware. This is done to evade antivirus signatures and make it difficult for security researchers to reverse engineer the program.\nAccess to System Resources: The file's role as a central hub for accessing My.Computer and My.Forms functionalities provides the program with a wide range of capabilities. An attacker could use this to access system information, interact with the file system, or manipulate the user interface without being detected.\nEvasion of Debugging: The [DebuggerHidden] and [EditorBrowsable] attributes are specifically used to hide code from standard debugging tools, a clear sign of an attempt to evade analysis and detection.\nNetwork Communication: The presence of Class8 for web services suggests that the malware can communicate with a command-and-control server to exfiltrate data or download further malicious payloads.\nIn summary, this file is a central component of a sophisticated piece of malware. Its primary function is to serve as a heavily obfuscated loader and a communication hub, designed to be as evasive and difficult to analyze as possible.\nFile: Class10.cs\n\nAnalysis\nPurpose / What it Does:\nThis file is a resource manager class, automatically generated by Visual Studio's \"StronglyTypedResourceBuilder.\" Its purpose is to provide strongly typed, programmatic access to the application's embedded resources, such as images, audio files, or binary data. The class is named Class10, which, along with the heavily obfuscated code, suggests it is a core, but hidden, component of the application. \nKey Functionality / How it Works:\nThe code contains multiple methods and properties that are highly obfuscated with nested while loops, goto statements, and complex integer arithmetic. This is not the code's original form; it has been intentionally scrambled.\nResourceManager and CultureInfo: The class uses System.Resources.ResourceManager to access embedded resources. CultureInfo is used to handle culture-specific resources.\nObfuscated Property Accessors: The properties ResourceManager_0, UnmanagedMemoryStream_0, and Byte_0 provide access to the resources. The code within these properties, however, is a classic example of obfuscation. Instead of a simple return statement, the code is littered with junk logic and goto statements to confuse analysis tools and make the code's flow indecipherable.\nResource Access: The UnmanagedMemoryStream_0, UnmanagedMemoryStream_1, and UnmanagedMemoryStream_2 properties retrieve resources as unmanaged memory streams, which are often used for loading raw binary data. The Byte_0 property retrieves a resource as a byte array. This is a common way for malware to embed payloads, such as other executables or configuration data, directly within its own binary.\nNotable Features & Indicators:\nExtreme Obfuscation: The code is not meant to be read by a human. The nonsensical loops and goto statements are a clear sign of obfuscation. This technique is used to prevent reverse engineering and antivirus signature detection.\nObfuscated Naming: The class name Class10 and property names like UnmanagedMemoryStream_0 are generic and meaningless, a common tactic to hide the file's purpose.\nEmbedded Payloads: The fact that the application retrieves binary data as a Byte[] or UnmanagedMemoryStream suggests that it's likely storing a hidden payload within its resources. This payload could be another malicious executable, a configuration file for a Command and Control (C2) server, or an encryption key. This is a common method for malware to stay undetected.\nVerdict\nThis file is highly malicious. While its underlying purpose is benign\u2014resource management\u2014the extensive use of obfuscation and the method of retrieving data suggest that it is a critical component of a malicious application. The code is designed to hide its true function, which is likely to extract and execute a hidden, malicious payload from the application's resources. This is a standard and well-known pattern used by sophisticated malware.\nFile: Class11.cs\n\nAnalysis\nPurpose / What it Does:\nThis file is an auto-generated, obfuscated class that provides access to the application's user settings. In a typical .NET application, this class would allow the program to read and write application-specific settings from a configuration file, such as app.config. The class is named Class11 and is a core part of the application's configuration management. \nKey Functionality / How it Works:\nThe code defines a single static property, MySettings_0, which is marked with [HelpKeyword(\"My.Settings\")]. This indicates that it's a strongly-typed wrapper for the application's settings, a feature commonly used in Visual Basic projects.\nObfuscated Property: The getter for the property, get { ... }, is heavily obfuscated. Instead of a simple return MySettings.Default;, it uses convoluted while loops, goto statements, and seemingly random integer arithmetic. This is a deliberate attempt to hide the simple functionality and make the code difficult to analyze.\nMySettings.Default: The core function of this code is to retrieve the default instance of the MySettings class. This class handles the reading and writing of user-specific or application-wide settings.\nMetadata Attributes: The class is decorated with multiple attributes that are typical of auto-generated code, but are also used for evasion.\n[StandardModule], [HideModuleName], [CompilerGenerated]: These are standard attributes for compiler-generated code.\n[DebuggerNonUserCode]: This attribute instructs a debugger to step over this code, preventing a security analyst from easily tracing its execution.\nNotable Features & Indicators:\nExtensive Obfuscation: The use of complex, non-sensical loops and goto statements to perform a single, simple operation is the most significant indicator. This is a hallmark of malicious code aiming to evade detection and reverse engineering.\nHiding from Debuggers: The [DebuggerNonUserCode] attribute serves a clear purpose: to make it harder to debug and understand the application's behavior.\nAccess to Settings: The file provides a central point of access to the application's settings, which can be used to store malicious configurations, such as C2 server URLs, encryption keys, or the paths to files it wants to exfiltrate.\nVerdict\nThis is a highly suspicious file. While its fundamental purpose\u2014accessing application settings\u2014is benign, the extensive and unnecessary obfuscation applied to a simple operation is a strong indicator of malicious intent. Malware authors frequently use this technique to make their code's true function difficult to discover. In the context of the other files analyzed, this component likely serves as an obfuscated gateway to retrieve malicious configurations or data stored within the application's settings.\nFile: ConfusedByAttribute.cs\n\nAnalysis\nPurpose / What it Does:\nThis file defines a custom C# attribute named ConfusedByAttribute. Attributes in C# are special classes that can be used to add metadata to code elements like classes, methods, or assemblies. This particular attribute is likely used by a code obfuscator to mark parts of the code that have been intentionally scrambled or \"confused.\" \nKey Functionality / How it Works:\nThe ConfusedByAttribute class inherits from System.Attribute, which is the base class for all custom attributes. It has a single constructor that takes a string argument. The constructor itself is empty, meaning it doesn't perform any actions. Its sole purpose is to hold the string value passed to it as metadata. In this context, the string would typically contain information about the obfuscation process, such as the name of the obfuscator used.\nNotable Features & Indicators:\nCustom Attribute: The class is a custom attribute, which is a common feature in software development for adding metadata.\nTrivial Implementation: The class's functionality is minimal; it only serves as a data holder. The real functionality lies with the tool that reads this attribute and acts upon it (i.e., the obfuscator).\nSelf-Descriptive Name: The name ConfusedByAttribute is a significant indicator. It directly refers to \"confusion,\" which is a synonym for obfuscation. This file is part of the obfuscation framework itself, not the malware payload. Its presence in a project indicates that the compiled code will be obfuscated.\nVerdict\nThis file is benign and informational. It contains no executable logic or malicious code. Its existence, however, is a strong signal that the application it belongs to has been obfuscated. This file would be compiled into the final executable and serve as a \"signature\" of the obfuscation tool. While the file itself is harmless, its presence confirms that the application has been intentionally made difficult to analyze. This is a common practice for malware authors and a key indicator of a program with hidden or malicious intent.\nFile: Form0.cs\n\nAnalysis\nPurpose / What it Does:\nThis file defines the application's entry point, which is the code that is executed when the program starts. It is an obfuscated class named Form0 that inherits from WindowsFormsApplicationBase. This file is responsible for initializing the main form, setting application-level properties (like visual styles), and starting the application's message loop.\nKey Functionality / How it Works:\nThe code contains several methods, all of which are heavily obfuscated.\nMain Method: The Main method is the program's entry point. It contains a try...finally block that is used to hide its simple logic within convoluted while loops and goto statements. After this junk code, it calls a method to set the application's rendering defaults and then invokes the Run method to start the application. The Run method uses a reference to Class6, which we previously identified as a heavily obfuscated class.\nConstructor: The Form0 constructor is also obfuscated with while loops and goto statements. It sets several key application properties, such as IsSingleInstance (which is set to false), EnableVisualStyles (set to true), and ShutdownStyle. It also calls set_SaveMySettingsOnExit with a value of true.\nOnCreateMainForm: This method is a standard part of WindowsFormsApplicationBase and is called to create the main form of the application. The implementation here, ((WindowsFormsApplicationBase)this).set_MainForm((Form)(object)Class6.Class7_0.GForm0_0);, again relies on the obfuscated Class6 to get an instance of the main form.\nNotable Features & Indicators:\nExtreme Obfuscation: Like the other files, the use of intricate while loops, goto statements, and random numbers in place of simple, direct code is a definitive sign of obfuscation. This is done to make the code unreadable and to frustrate analysis.\nEvasion of Debugging: The [DebuggerStepThrough] and [DebuggerHidden] attributes are explicitly used to tell the debugger to skip this code. This is a common technique used by malware to hide its startup routines from security analysts.\nReliance on Obfuscated Components: The entire file relies on the heavily obfuscated Class6 to get its main form and other application settings. This circular reliance on obfuscated code makes the entire application difficult to analyze as a whole.\nIsSingleInstance: The fact that IsSingleInstance is set to false means that multiple copies of the application can run simultaneously. While this is a standard configuration option, some malware can use this to run multiple instances for redundancy or to perform different tasks.\nVerdict\nThis file is highly malicious. It is the main entry point of the application and is deliberately designed to be as difficult to analyze as possible. It is a clear example of an obfuscated loader, whose primary purpose is to initialize the program and then pass control to other obfuscated components (like Class6). The combination of extreme obfuscation, anti-debugging attributes, and reliance on other suspicious classes provides overwhelming evidence that this is a malicious program. \nFile: GForm3.cs\n\nAnalysis\nPurpose / What it Does:\nThis file defines a Windows Form class named GForm3. Based on the code, it is a graphical user interface (GUI) component that is likely a part of a larger application. The form contains two Label controls and has its appearance and properties configured programmatically. \nKey Functionality / How it Works:\nThe code for this form is a mix of auto-generated Visual Studio code and heavy obfuscation. The class inherits from System.Windows.Forms.Form, and its components are accessed through obfuscated properties (Label_0, Label_1).\nForm and Control Initialization: The constructor public GForm3() is designed to call method_0() to set up the form and its controls. The Dispose method is also present and contains a complex try-finally block with obfuscated goto logic.\nLayout and Appearance: The method_0() is a long, obfuscated block of code that programmatically sets the form's properties. It configures the form to be a fixed-size, non-resizable window without a minimize or maximize box. It also sets the TopMost property to true, which ensures it stays on top of all other windows.\nEmbedded Resources: The form sets its background image and text on the labels from embedded resources, as seen by the use of ComponentResourceManager and methods that are likely obfuscated wrappers for resource lookups. The text on Label_0 is _003CModule_003E.smethod_26<string>(3752085502u) and on Label_1 is _003CModule_003E.smethod_26<string>(2662451233u). These are not human-readable strings but rather encoded values that are a tell-tale sign of obfuscation.\nObfuscation Techniques: The file extensively uses obfuscation. The Dispose method, the constructor, and the method_0() are all filled with junk logic using goto statements, non-sensical loops, and integer math to obscure the true, simple function of the code. The [DebuggerNonUserCode] attribute is used to make the code difficult to debug.\nNotable Features & Indicators:\nObfuscated and Generic Naming: The class name GForm3 is generic and provides no descriptive information. All methods and properties are similarly obfuscated, which is a key trait of malicious code.\nTop-Most Window: The TopMost property being set to true is a common feature in malware, especially ransomware. By keeping the form on top of all other windows, the application can lock out the user and prevent them from interacting with other programs, effectively holding the system hostage.\nNon-Resizable Window: The fixed-size window and lack of minimize/maximize buttons are also common in ransomware, as they prevent the user from simply minimizing the ransom note or resizing it to see what is happening in the background.\nEmbedded, Obfuscated Text: The text for the labels is not hardcoded but is retrieved from obfuscated strings within the executable. This is done to prevent simple string scans from identifying the malicious application's messages. This form is likely a ransom note.\nVerdict\nThis file is highly malicious. The combination of extreme code obfuscation and the specific UI design strongly indicates that this is a ransomware note. The form is designed to be difficult to close and to remain on top of all other windows, which is a classic tactic used by ransomware to prevent the user from regaining control of their computer. The embedded strings, along with the obfuscated code, make it difficult to determine the exact message, but it is highly likely a message demanding payment to decrypt files. This file, while not directly performing the encryption, is a core component of a ransomware attack.\nFile: AssemblyInfo.cs\n\nAnalysis\nPurpose / What it Does:\nThis file is the assembly information file for a .NET application. It contains metadata that is embedded into the final compiled executable. This metadata includes details about the assembly, such as its name, version, company, and copyright information, which can be viewed in the file's properties in Windows. \nKey Functionality / How it Works:\nThe file contains a series of attributes that define the assembly's properties. These attributes are consumed by the .NET compiler during the build process to generate the assembly's manifest. Key metadata points include:\nAssemblyTitle: \"Annabelle\"\nAssemblyProduct: \"UpdateBackup\"\nAssemblyVersion: \"1.0.0.0\"\nAssemblyFileVersion: \"2.1.0.0\"\nAssemblyCopyright: \"Copyright \u00c2\u00a9 2018\"\nGuid: \"5df2ffa5-b503-4c3d-bf9e-e585e428b4be\"\nComVisible(false): Specifies that this assembly is not intended for use with COM (Component Object Model), a standard practice for most .NET applications.\nNotable Features & Indicators:\nSuppressIldasm: This module-level attribute prevents the ildasm.exe tool (a .NET disassembler) from disassembling the code. This is a clear attempt to prevent reverse engineering and analysis of the application.\nConfusedBy(\"ConfuserEx v1.0.0\"): This attribute explicitly names the obfuscation tool used to protect the code\u2014ConfuserEx, a well-known open-source obfuscator. This is a definitive confirmation that the code has been intentionally scrambled.\nMismatching Names: The AssemblyTitle \"Annabelle\" and AssemblyProduct \"UpdateBackup\" suggest a misleading or generic purpose. The name \"UpdateBackup\" is a common tactic used by malware authors to make their malicious files appear to be benign system utilities.\nBlank Company and Description: The AssemblyCompany and AssemblyDescription fields are left empty, a frequent practice for malware authors to avoid leaving any identifying information about themselves or their organization.\nVerdict\nThis is a highly suspicious file. While it does not contain any malicious code itself, the metadata it defines provides overwhelming evidence that the application is intentionally designed to be covert and difficult to analyze. The explicit use of SuppressIldasm and the ConfusedBy attribute confirms that code obfuscation has been applied to this executable. The use of a benign-sounding product name like \"UpdateBackup\" and the omission of company information are common traits of malware. This file is a key piece of forensic evidence that confirms the malicious nature of the application.\nFile: MySettings.cs\n\nAnalysis\nPurpose / What it Does:\nThis file defines a C# class named MySettings that manages application settings. It is part of the Annabelle.My namespace and is a boilerplate file generated by Visual Studio's settings designer. Its purpose is to provide a central, strongly-typed location for the application to store and retrieve persistent configuration data. \nKey Functionality / How it Works:\nThe code defines a class that inherits from ApplicationSettingsBase, a standard .NET class for handling settings. The file's most important part is the Default property, which provides access to the settings.\nObfuscation: The Default property's getter is heavily obfuscated. It contains numerous while loops and goto statements that are designed to hide its simple logic of retrieving a singleton instance of MySettings. This is a classic example of code confusion meant to mislead analysis tools and researchers.\nSynchronization: The code uses Monitor.Enter and Monitor.Exit to create a lock around the settings initialization process. This is a standard multithreading practice to ensure that the settings are initialized safely in a multi-threaded environment.\nEvent Hooking: The code hooks into the Application.Shutdown event. When the application exits, it executes a delegated method (another obfuscated block) that calls Class11.MySettings_0.Save(). This ensures that any changes to the settings are saved before the application closes.\nNotable Features & Indicators:\nExtreme Code Obfuscation: The primary indicator of a malicious file is the extreme obfuscation. The simple act of retrieving a static class instance is hidden within a tangled web of while loops and goto statements.\nObfuscated Namespace: The namespace is Annabelle.My, which connects this file to the overall project named \"Annabelle,\" a project we previously identified as being malicious.\nGeneric Naming: The class name MySettings and the methods like smethod_1, smethod_2, etc., are generic and provide no descriptive information, which is a common tactic used to conceal the code's true purpose.\nPersistence Mechanism: The fact that the application saves its settings on exit is a feature that could be exploited by malware. It can use this mechanism to save its configuration, C2 server URLs, or other critical data so that it can persist across reboots.\nVerdict\nThis file is highly malicious. While its underlying function (managing application settings) is benign, the heavy obfuscation is a definitive indicator of a malicious program. The file is part of a larger obfuscated framework designed to hide the program's true intentions. It enables a key feature of the malware\u2014persistence and configuration management\u2014and is designed to resist all forms of analysis and debugging. The combination of its obfuscation, generic naming, and integration with other suspicious files makes it a critical component of a malicious attack. \nFile: GForm0.cs \n\nAnalysis\nPurpose / What it Does:\nThis file defines the primary malicious component of the application. It is a highly obfuscated Windows Forms class that serves as the operational core of a ransomware attack. Its purpose is to locate target files, encrypt them using a symmetric cryptographic algorithm, manipulate the system to ensure persistence and control, and manage the user interface that displays the attack's progress and the subsequent ransom note. \nKey Functionality / How it Works:\nThe code in GForm0.cs is intentionally made difficult to read through a series of obfuscation techniques, including generic names (GForm0, method_4, etc.), meaningless while loops, goto statements, and a complex network of internal helper methods (smethod_1 through smethod_95) that wrap standard .NET functions.\nSystem Manipulation (method_4 to method_48): These methods systematically perform a wide-ranging attack on the Windows Registry. They create, open, and set values in various registry keys, likely to establish persistence, disable security features, or disrupt normal system operations. A key detail is the repeated call to SendNotifyMessage, which forces the operating system to apply these changes immediately, making the malware highly effective.\nFile Finding and Staging (method_49): This method is the file-scanning component of the ransomware. It iterates through specific directories (MyDocuments, MyMusic, MyPictures) and likely other logical drives to find files with certain extensions (the extensions are hidden in obfuscated strings like _003CModule_003E.smethod_29<string>(1884157590u)). It adds the paths of these files to a ListBox on the form, creating a target list for encryption.\nEncryption Engine (method_52): This method contains the core cryptographic logic. It uses the RijndaelManaged class, which is a .NET implementation of AES encryption. It takes a file path, a key, and an initialization vector (IV) to encrypt or decrypt a file. After successfully encrypting a file, the code deletes the original, unencrypted file, which is a classic ransomware tactic.\nUI and Timer Logic (method_53 and method_54): The method_53 function is linked to a Timer object. It periodically checks the progress of the encryption by comparing the ListBox count to a ProgressBar value. Once the encryption is complete, it hides the current form, shows a different form (likely the ransom note), and stops the timer. This forms the control loop of the attack, managing the user's perception and interaction. The method_54 method initializes the form and its controls (ProgressBars, ListBox, etc.), setting their properties and appearance.\nVerdict\nThis file is highly malicious. It is the central, heavily obfuscated class of a ransomware application. The code contains a complete end-to-end implementation of a ransomware attack, from system-level registry manipulation and file discovery to the actual encryption of data and the control of the user interface. The use of advanced obfuscation techniques, combined with the presence of MessageBox calls, file I/O operations, and direct registry manipulation, provides conclusive evidence of its hostile intent. This is a dangerous and well-crafted piece of malware.\nFile: GForm2.cs\nAnalysis\nPurpose / What it Does:\nThis file defines a Windows Forms class named GForm2. It is a highly obfuscated user interface component of a ransomware program. This form's purpose is to display the encryption/decryption progress, likely providing visual feedback to the user as the malicious operations are carried out. It contains progress bars, a list box, and a timer, all designed to make the malware appear to be a legitimate, albeit destructive, application. \nKey Functionality / How it Works:\nThe code is heavily obfuscated with generic names (GForm2, method_0, etc.), convoluted control flow (while loops, goto statements), and wrapped function calls (smethod_1 through smethod_54) that hide its true purpose.\nForm Initialization (method_0): This method sets up the form's appearance, including making it a fixed-size, non-resizable window without minimize or maximize buttons. It also sets the background and text colors to black and red, respectively, a common aesthetic for ransom notes. It also hides the form from the taskbar, making it harder for the user to close it.\nForm Control: The form is designed to be difficult to close. The Form.Dispose method is obfuscated, and the method_1 event handler, which is tied to the FormClosing event, simply cancels the closing, effectively trapping the user.\nFile Scanning and UI Updates (method_3): This is the most complex method in the file. It systematically scans the user's file system for files to encrypt. It iterates through directories like MyDocuments, MyMusic, and MyPictures and adds the paths of files with specific extensions (which are, once again, hidden in obfuscated strings) to a ListBox on the UI. It then starts a Timer (Timer_0), which will trigger the encryption process in the background.\nThe Decryption Loop (method_4): This method is likely the core of the decryption process. It iterates through the files listed in the ListBox, removes a specific, obfuscated file extension (.crypted, for example) from the file name, and then calls a decryption method. This method uses a ProgressBar to show the progress. After decryption, it deletes the original encrypted file. This is the logic that the attacker would provide to the victim after receiving a ransom.\nObfuscation and Evasion: The file uses attributes like [DebuggerNonUserCode] to instruct the debugger to skip this code, making it difficult to analyze. The obfuscated strings (_003CModule_003E.smethod_27<string>(...)) are used for file extensions, system messages, and other key details to avoid detection.\nVerdict\nThis file is highly malicious. It is a central, operational component of a ransomware application. It is designed to visually demonstrate the malware's progress to the user while performing destructive actions in the background. Its core function is to find, prepare, and manage the encryption/decryption of files. The presence of a ListBox for displaying files, progress bars for showing the attack's status, and code that prevents the user from closing the form provides conclusive evidence of its malicious nature. This is a sophisticated and dangerous piece of malware.\n5. Conclusion:\nThis Malware is a highly sophisticated and dangerous piece of ransomware. The files, when analyzed as a complete package, reveal a well-structured and meticulously designed malicious application. Every component, from the project configuration to the user interface, is crafted with the dual purpose of performing a destructive attack while actively evading detection and analysis.\nThe key pieces of evidence supporting this conclusion are:\nExtreme Obfuscation: The consistent and widespread use of code obfuscation is the single most significant indicator of malicious intent. Files like Class6.cs and GForm0.cs are intentionally rendered unreadable with meaningless names, convoluted control flow (goto statements, non-sensical loops), and encrypted/encoded strings. This is a deliberate tactic to bypass antivirus software signatures and frustrate human-led reverse engineering efforts. The presence of the ConfusedByAttribute.cs file explicitly confirms that an obfuscator, specifically \"ConfuserEx,\" was used, leaving no doubt about the authors' intent to conceal the program's true function.\nSystem-Level Malicious Actions: The code is not a simple proof-of-concept; it is a full-fledged attack tool. Methods within GForm0.cs and GForm1.cs perform a broad and systematic assault on the Windows operating system. They:\nAchieve Persistence: The application modifies numerous keys in the Registry.LocalMachine hive to ensure it runs automatically upon system startup.\nEvade Security: It attempts to terminate a long list of processes, likely targeting antivirus, anti-malware, and other security-related applications.\nManipulate User Control: The program uses Windows API calls and form event handlers to create a top-most, unclosable window, effectively locking the user out of their system.\nCore Ransomware Functionality: The files explicitly outline the entire ransomware lifecycle:\nFile Discovery: The GForm0.cs and GForm2.cs files contain logic to scan the user's file system for specific file types, building a list of targets for encryption.\nCryptographic Payload: The GForm0.cs file houses the core encryption/decryption engine, using the RijndaelManaged class (AES algorithm) to encrypt files. Crucially, it deletes the original files after a successful encryption, making recovery impossible without the key.\nCommand and Control (C2): GForm1.cs attempts to connect to an external server to download data, which could be a decryption key, updated instructions, or a second-stage payload.\nUser Interface: The UI, defined in GForm1.cs and GForm2.cs, is designed as a ransom note. It features a countdown timer, progress bars for the attack's progress, and controls for the victim to enter a decryption key, all while presenting a threatening, non-closable window.\nIn conclusion, this project is unequivocally malicious. It is a dangerous piece of malware designed to encrypt a victim's files, demand a ransom, and aggressively protect itself from detection and removal.\nDynamic Analysis of Annabelle\n\n\nTor Links \nAnti-Detection\nAnnabelle.exe invoked the Windows API function CreateProcessW with the following command line:\n\"%WINDIR%\\System32\\shutdown.exe\" -r -t 00 -f\nTechnical Breakdown:\nCreateProcessW: A Windows API used to create (start) a new process.\nCommand Executed:\nshutdown.exe \u2013 Native Windows tool to shut down or restart the system.\n-r \u2013 Restart the system.\n-t 00 \u2013 Set timer to 0 seconds (immediate action).\n-f \u2013 Forcefully close all applications without warning or saving.\nSuspended Mode:\n The process was created in suspended mode, meaning it was started but paused immediately. This technique is often used by malware for:\nProcess Injection (inserting malicious code into a legitimate process).\nEvasion (running malicious code inside a trusted system process to avoid detection).\nImpact:\nForces the infected machine to restart instantly, closing all programs without saving data.\nInterrupts normal user activity and may facilitate malware persistence or further infection after reboot.\nWrites data to a remote process\nProof\n\"Annabelle.exe\" wrote 00000FB8 bytes to a remote process \"%WINDIR%\\System32\\vssadmin.exe\" (PID: 6784)\n \"Annabelle.exe\" wrote 00000008 bytes to a remote process \"C:\\Windows\\System32\\vssadmin.exe\" (PID: 6784)\n \"Annabelle.exe\" wrote 00000FB8 bytes to a remote process \"C:\\Windows\\System32\\vssadmin.exe\" (PID: 3288)\n \"Annabelle.exe\" wrote 00000008 bytes to a remote process \"C:\\Windows\\System32\\vssadmin.exe\" (PID: 3288)\n \"Annabelle.exe\" wrote 00000FB8 bytes to a remote process \"C:\\Windows\\System32\\vssadmin.exe\" (PID: 6784)\n \"Annabelle.exe\" wrote 00000008 bytes to a remote process \"C:\\Windows\\System32\\vssadmin.exe\" (PID: 6784)\n \"Annabelle.exe\" wrote 00000FB8 bytes to a remote process \"C:\\Windows\\System32\\netsh.exe\" (PID: 3288)\n \"Annabelle.exe\" wrote 00000008 bytes to a remote process \"C:\\Windows\\System32\\netsh.exe\" (PID: 212)\n \"Annabelle.exe\" wrote 00000FB8 bytes to a remote process \"C:\\Windows\\System32\\shutdown.exe\" (PID: 212)\n \"Annabelle.exe\" wrote 00000008 bytes to a remote process \"C:\\Windows\\System32\\shutdown.exe\" (PID: 212)\n\n Annabelle.exe was observed writing data into multiple remote processes, including:\n%WINDIR%\\System32\\vssadmin.exe (various Process IDs: 6784, 3288)\n%WINDIR%\\System32\\netsh.exe (Process IDs: 3288, 212)\n%WINDIR%\\System32\\shutdown.exe (Process ID: 212)\nData sizes written ranged between 0x00000FB8 bytes (\u22484024 bytes) and 0x00000008 bytes (8 bytes).\nTechnical Breakdown:\nWriting to a Remote Process:\n This means the malware is injecting its own code or data into a process that it did not originally start. In this case, it is targeting legitimate Windows system processes (vssadmin.exe, netsh.exe, and shutdown.exe).\nCommon Targets:\nvssadmin.exe \u2013 Windows utility that manages Volume Shadow Copies (used for file backups). Ransomware often abuses it to delete backups, making recovery impossible.\nnetsh.exe \u2013 A network configuration utility, potentially abused to disable firewalls or change network settings.\nshutdown.exe \u2013 Windows shutdown/restart utility, used to force restarts or disrupt the system.\nPurpose of This Technique:\nProcess Injection: By writing malicious code into trusted system processes, Annabelle can:\nRun with elevated privileges.\nHide from security tools (because the code runs inside legitimate Windows binaries).\nPerform destructive actions (e.g., disabling backups, killing defenses, restarting system).\nImpact:\nDisables System Recovery: By tampering with vssadmin.exe, the malware likely removes backup snapshots, preventing file restoration after encryption or destruction.\nWeakens Security: Writing to netsh.exe may allow disabling of firewalls or altering of network rules.\nSystem Disruption: Writing to shutdown.exe helps enforce forced reboots to disrupt operations or finalize infection.\nDisables Command Prompt (cmd)\nDetails\n\"Annabelle.exe\" (Path:\"HKLM\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS\\SYSTEM\"; Key: \"DISABLECMD\"; Value: \"02000000\")\n \"Annabelle.exe\" (Path:\"HKCU\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS\\SYSTEM\"; Key: \"DISABLECMD\"; Value: \"02000000\")\n\n Annabelle.exe modified Windows Registry keys to disable access to the Command Prompt (cmd.exe):\nRegistry Path (HKLM):\n HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\nKey: DisableCMD\nValue: 0x02000000\nRegistry Path (HKCU):\n HKCU\\SOFTWARE\\Policies\\Microsoft\\Windows\\System\nKey: DisableCMD\nValue: 0x02000000\nTechnical Breakdown:\nHKLM (HKEY_LOCAL_MACHINE): Applies the restriction system-wide for all users.\nHKCU (HKEY_CURRENT_USER): Applies the restriction for the currently logged-in user.\nDisableCMD Value:\nA registry setting that controls whether Command Prompt is allowed.\nValue 0x2 (decimal 2) \u2192 Completely disables cmd.exe, preventing users from opening or running batch scripts.\nPurpose of This Technique:\nRestrict User Control: Prevents IT staff, admins, or users from using the Command Prompt to investigate, terminate malware, or run recovery commands.\nPersistence & Defense Evasion: Makes it harder to remove the malware using built-in Windows tools.\nAnti-Forensics: Blocks one of the primary utilities often used in manual malware cleanup.\nImpact:\nUsers cannot open Command Prompt.\nBatch files (.bat) and command-line troubleshooting are blocked.\nIT staff lose a critical tool for system recovery and investigation.\nDisables Windows Registry Editor (regedit)\nDetails\n\"Annabelle.exe\" (Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\POLICIES\\SYSTEM\"; Key: \"DISABLEREGISTRYTOOLS\"; Value: \"01000000\")\n \"Annabelle.exe\" (Path: \"HKCU\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\POLICIES\\SYSTEM\"; Key: \"DISABLEREGISTRYTOOLS\"; Value: \"01000000\")\nAnnabelle.exe modified Windows Registry keys to disable access to the Windows Registry Editor (regedit.exe):\nRegistry Path (HKLM):\n HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\nKey: DisableRegistryTools\nValue: 0x01000000\nRegistry Path (HKCU):\n HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\nKey: DisableRegistryTools\nValue: 0x01000000\nTechnical Breakdown:\nHKLM (HKEY_LOCAL_MACHINE): Applies the restriction system-wide to all users.\nHKCU (HKEY_CURRENT_USER): Applies the restriction only to the currently logged-in user.\nDisableRegistryTools Value:\nA registry setting that controls access to the Registry Editor.\nValue 0x1 (decimal 1) \u2192 Disables access to regedit.exe. Users attempting to launch it will receive an error message stating that Registry editing has been disabled by your administrator.\nPurpose of This Technique:\nPrevents Remediation: Stops users or IT staff from inspecting or removing malicious registry entries created by the malware.\nPersistence: Protects the malware\u2019s own registry modifications (e.g., disabling cmd, startup persistence).\nDefense Evasion: Blocks one of the primary tools used by administrators to undo malware changes.\nImpact:\nUsers and administrators cannot open Registry Editor.\nCritical system settings and security configurations cannot be viewed or corrected manually.\nMalware gains more control over the system by hiding its tracks in the Registry.\nDisables Windows Task Manager (taskmgr)\nDetails\n\"Annabelle.exe\" (Path: \"HKCU\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\POLICIES\\SYSTEM\"; Key: \"DISABLETASKMGR\"; Value: \"01000000\")\n \"Annabelle.exe\" (Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\POLICIES\\SYSTEM\"; Key: \"DISABLETASKMGR\"; Value: \"01000000\")\n\nRegistry Path (HKCU):\n HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\nKey: DisableTaskMgr\nValue: 0x01000000\nRegistry Path (HKLM):\n HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\nKey: DisableTaskMgr\nValue: 0x01000000\nTechnical Breakdown:\nHKLM (HKEY_LOCAL_MACHINE): Applies the restriction system-wide for all users.\nHKCU (HKEY_CURRENT_USER): Applies the restriction to the currently logged-in user.\nDisableTaskMgr Value:\nValue 0x1 (decimal 1) \u2192 Completely disables Task Manager. Attempts to open it will display a message like \u201cTask Manager has been disabled by your administrator.\u201d\nPurpose of This Technique:\nPrevents Malware Termination: Stops users or IT staff from seeing or killing malicious processes, including Annabelle itself.\nPersistence: Ensures the malware continues running without interruption.\nDefense Evasion: Blocks one of the most commonly used tools for malware detection and removal.\nImpact:\nUsers cannot open Task Manager to monitor or terminate suspicious programs.\nMalware processes remain hidden and protected.\nLimits the ability of administrators to respond to the infection in real time.\nTries to disable Windows defender Anti Spyware\nDetails\n\"Annabelle.exe\" (Path: \"HKLM\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS DEFENDER\"; Key: \"DISABLEANTISPYWARE\"; Value: \"01000000\")\n Registry Path (HKLM):\n HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\nKey: DisableAntiSpyware\nValue: 0x01000000\nTechnical Breakdown:\nHKLM (HKEY_LOCAL_MACHINE): Applies the restriction system-wide for all users.\nDisableAntiSpyware Value:\nValue 0x1 (decimal 1) \u2192 Completely disables Windows Defender, preventing it from running or scanning the system.\nPurpose of This Technique:\nDisables Real-Time Protection: Stops Windows Defender from detecting, blocking, or removing the malware.\nPersistence: Ensures the malware can remain on the system without interference from the built-in antivirus.\nDefense Evasion: Helps the malware execute its payload (e.g., process injection, system modifications) without triggering alerts.\nImpact:\nWindows Defender is turned off system-wide.\nSystem becomes vulnerable to other malware and attacks.\nMalware can perform malicious actions (modifying processes, deleting backups, restarting the system) without being blocked.\n Tries to disable Windows defender via registry\nDetails\nRegistry Path (HKCU):\n HKCU\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Real-Time Protection\nKey: DisableRealtimeMonitoring\nValue: 0x01000000\nRegistry Path (HKLM):\n HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Real-Time Protection\nKey: DisableRealtimeMonitoring\nValue: 0x01000000\nTechnical Breakdown:\nHKLM (HKEY_LOCAL_MACHINE): Applies the setting system-wide for all users.\nHKCU (HKEY_CURRENT_USER): Applies the setting to the currently logged-in user.\nDisableRealtimeMonitoring Value:\nValue 0x1 (decimal 1) \u2192 Turns off real-time scanning of files, processes, and system activity by Windows Defender.\nPurpose of This Technique:\nDisables Active Protection: Prevents Windows Defender from automatically detecting or blocking malicious activity as it occurs.\nEnables Persistence: Malware can perform tasks like injecting into system processes, modifying registry keys, and deleting backups without being interrupted.\nDefense Evasion: Helps Annabelle avoid detection from the system\u2019s built-in antivirus defenses.\nImpact:\nReal-time antivirus protection is disabled.\nMalware can operate undetected for extended periods.\nSystem is exposed to additional threats due to inactive security monitoring.\nSystem Destruction\nDeletes volume snapshots (often used by ransomware)\nDetails\nDeletes volume snapshots files \"vssadmin.exe\" with commandline \"vssadmin delete shadows /all /quiet\"\n Deletes volume snapshots files \"vssadmin.exe\" with commandline \"vssadmin delete shadows /all /quiet\"\n Deletes volume snapshots files \"vssadmin.exe\" with commandline \"vssadmin delete shadows /all /quiet\"\n\n Technical Breakdown:\nvssadmin.exe \u2013 A legitimate Windows tool used to manage Volume Shadow Copies (VSS), which are backup snapshots of files and system states.\nCommand Parameters:\n/all \u2192 Delete all existing shadow copies on all volumes.\n/quiet \u2192 Suppress confirmation prompts; runs silently without notifying the user.\nPurpose of This Technique:\nRansomware-Like Behavior: Deleting shadow copies prevents users from restoring their files using Windows\u2019 built-in backup system.\nPersistence & Damage: Ensures that any encrypted or modified files cannot be recovered easily.\nStealth: Using /quiet makes this action invisible to the user.\nImpact:\nRemoves all system backup snapshots, making data recovery impossible without an external backup.\nIncreases the destructive potential of the malware.\nDisables a common recovery option used by IT staff or users to undo system damage.\n Disables system restore\nDetails\n\u201cAnnabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKCU\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS NT\\SYSTEMRESTORE\"; Key: \"DISABLESR\"; Value: \"01000000\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS NT\\SYSTEMRESTORE\"; Key: \"DISABLESR\"; Value: \"01000000\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKCU\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS NT\\SYSTEMRESTORE\"; Key: \"DISABLECONFIG\"; Value: \"01000000\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\POLICIES\\MICROSOFT\\WINDOWS NT\\SYSTEMRESTORE\"; Key: \"DISABLECONFIG\"; Value: \"01000000\")\n\n Technical Breakdown:\nDisableSR \u2192 Turns off the System Restore feature, preventing the creation of restore points.\nDisableConfig \u2192 Prevents users from configuring or enabling System Restore.\nHKLM vs HKCU \u2192 HKLM applies system-wide, while HKCU applies to the currently logged-in user.\nPurpose of This Technique:\nPrevents Recovery: Stops users from using restore points to revert system changes caused by malware.\nPersistence: Ensures that malicious changes remain even if the user attempts to restore the system.\nDefense Evasion: Blocks one of the built-in recovery mechanisms that IT staff often rely on to undo malware effects.\nImpact:\nSystem Restore is fully disabled for all users.\nUsers cannot create or revert to restore points.\nMalware can maintain control over the system and prevent recovery without external backups.\n Shutdown/reboot a Windows system\nDetails\nProcess \"shutdown.exe\" with commandline \"-r -t 00 -f\" \nTechnical Breakdown:\nshutdown.exe \u2013 A built-in Windows utility used to shut down, restart, or log off the system.\nCommand Parameters:\n-r \u2192 Restart the system.\n-t 00 \u2192 Timer set to 0 seconds (restart immediately).\n-f \u2192 Forcefully close all running applications without prompting to save work.\nPurpose of This Technique:\nDisrupt Operations: Forces an immediate system restart, which can interrupt users or automated processes.\nFinalize Malware Actions: Often used after modifying critical system settings (like registry changes, deleting backups, or injecting into processes) to ensure changes take effect.\nEvade Detection: Rapid restart can prevent users from noticing malware activity before the system reboots.\nImpact:\nAny unsaved work is lost due to forced application closures.\nSystem restarts immediately, potentially interrupting IT remediation or investigation.\nMalware may use this as a mechanism to complete payload execution and maintain persistence.\nSystem Security\nSpawns a lot of processes\nDetails\nSpawned process \"Annabelle.exe\"\n Spawned process \"vssadmin.exe\" with commandline \"vssadmin delete shadows /all /quiet\"\n Spawned process \"vssadmin.exe\" with commandline \"vssadmin delete shadows /all /quiet\"\n Spawned process \"vssadmin.exe\" with commandline \"vssadmin delete shadows /all /quiet\"\n Spawned process \"NetSh.exe\" with commandline \"NetSh Advfirewall set allprofiles state off\"\n Spawned process \"shutdown.exe\" with commandline \"-r -t 00 -f\" Spawned process \"Annabelle.exe\" \n\n Technical Breakdown:\nProcess Spawning: Malware creates child processes to run commands with system utilities or its own executable.\nvssadmin.exe \u2192 Used to delete backups (Volume Shadow Copies).\nNetSh.exe \u2192 Alters firewall settings, turning protection off to allow further malicious activity.\nshutdown.exe \u2192 Forces reboot to finalize system modifications.\nSelf-Spawning \u2192 Ensures persistence or may evade detection by restarting its own execution in case it is terminated.\nPurpose of This Technique:\nDestruction of Recovery Options: Removing backup snapshots.\nSecurity Evasion: Disabling firewall and antivirus mechanisms.\nSystem Disruption: Immediate restarts to finalize changes or prevent user intervention.\nPersistence: Ensures malware remains active even if initially terminated.\nImpact:\nBackup files are deleted, leaving no easy recovery.\nFirewall is turned off, increasing vulnerability to network attacks.\nForced restart interrupts users and can help malware execute pending actions.\nMalware can maintain multiple active instances, making removal harder.\nModifies auto-execute functionality by setting/creating a value in the registry\nDetails\n\"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\RUN\"; Key: \"UPDATEBACKUP\"; Value: \"C:\\Annabelle.exe\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKCU\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\RUN\"; Key: \"UPDATEBACKUP\"; Value: \"C:\\Annabelle.exe\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\WOW6432NODE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\RUN\"; Key: \"UPDATEBACKUP\"; Value: \"C:\\Annabelle.exe\")\n \"Annabelle.exe\" (Access type: \"CREATE\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\MSCONFIG.EXE\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\MSCONFIG.EXE\"; Key: \"DEBUGGER\"; Value: \"RIP\")\n \"Annabelle.exe\" (Access type: \"CREATE\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\TASKMGR.EXE\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\TASKMGR.EXE\"; Key: \"DEBUGGER\"; Value: \"RIP\")\n \"Annabelle.exe\" (Access type: \"CREATE\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\CMD.EXE\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\CMD.EXE\"; Key: \"DEBUGGER\"; Value: \"RIP\")\n\"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\CHROME.EXE\"; Key: \"DEBUGGER\"; Value: \"RIP\")\n \"Annabelle.exe\" (Access type: \"CREATE\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\FIREFOX.EXE\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\FIREFOX.EXE\"; Key: \"DEBUGGER\"; Value: \"RIP\")\n \"Annabelle.exe\" (Access type: \"CREATE\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\OPERA.EXE\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\OPERA.EXE\"; Key: \"DEBUGGER\"; Value: \"RIP\")\n \"Annabelle.exe\" (Access type: \"CREATE\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\MICROSOFTEDGE.EXE\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\MICROSOFTEDGE.EXE\"; Key: \"DEBUGGER\"; Value: \"RIP\")\n \"Annabelle.exe\" (Access type: \"CREATE\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\MICROSOFTEDGECP.EXE\")\n \"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKLM\\SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\IMAGE FILE EXECUTION OPTIONS\\MICROSOFTEDGECP.EXE\"; Key: \"DEBUGGER\"; Value: \"RIP\")\n\n Technical Breakdown:\nIFEO Debugger Hijacking: By setting the DEBUGGER value to a non-existent program (RIP), Windows tries to \u201cdebug\u201d the target executable and fails, effectively blocking it from running.\nTargeted Executables: Both system tools (Task Manager, MSCONFIG, CMD) and browsers (Chrome, Firefox, Opera, Edge) are blocked.\nPurpose of This Technique:\nPrevents User Mitigation: Stops users and IT staff from running critical tools to detect or remove the malware.\nInterferes with Normal Operation: Blocks browsers to limit internet access or prevent updates/security checks.\nPersistence & Control: Strengthens malware control over the system.\nImpact:\nMalware runs automatically on startup.\nCritical system tools (Task Manager, CMD, MSCONFIG) are disabled.\nBrowsers may be blocked or fail to launch.\nSystem becomes harder to manage and malware removal is obstructed.\nModifies proxy settings\nDetails\n\"Annabelle.exe\" (Access type: \"SETVAL\"; Path: \"HKCU\\SOFTWARE\\MICROSOFT\\WINDOWS\\CURRENTVERSION\\INTERNET SETTINGS\\ZONEMAP\"; Key: \"PROXYBYPASS\"; Value: \"01000000\")\n\n\nTechnical Breakdown:\nProxyBypass: Configures exceptions for proxy servers, determining which addresses bypass the configured proxy.\nHKCU (HKEY_CURRENT_USER): Applies this change only to the currently logged-in user.\nSetting this value can allow malware to circumvent network security or filtering mechanisms if the system uses a proxy for monitoring or filtering traffic.\nPurpose of This Technique:\nNetwork Evasion: Malware may bypass security monitoring or content filtering by modifying proxy behavior.\nPersistence in Communication: Ensures that malicious network activity is less likely to be blocked or logged.\nStealth: Helps maintain connection to remote command-and-control servers or exfiltrate data.\nImpact:\nNetwork requests may bypass configured proxy servers, potentially evading corporate monitoring or firewalls.\nMalware can communicate more freely over the network.\nUsers and IT staff may be unaware of changes unless network traffic is monitored.\nWrite many files with double extensions\nDetails\n\"Annabelle.exe\" writes more than 100 files with extension \".accdb.ANNABELLE\"\nTechnical Breakdown:\n.accdb \u2192 Default file extension for Microsoft Access database files.\n.ANNABELLE \u2192 Malware-specific extension appended to indicate files have been modified or encrypted by Annabelle.exe.\nWriting new files with this extension suggests malicious file encryption or alteration, often seen in ransomware behavior.\nPurpose of This Technique:\nFile Encryption: Likely renders the original files unusable or inaccessible without a decryption mechanism.\nData Tampering / Ransom: Indicates the malware is targeting important user or database files for potential ransom or sabotage.\nPersistence & Stealth: By appending a custom extension, malware tracks which files it has affected while keeping its activity less obvious.\nImpact:\nOver 100 Access database files are likely encrypted or corrupted.\nUsers cannot access critical data.\nIT recovery requires external backups or specialized decryption tools.\nIndicates the malware may have ransomware-like capabilities targeting databases.\nInformation Retrieval\nCalls an API typically used for keylogging\nDetails\n\"Annabelle.exe\" called \"GetKeyState\" with parameters {\"nVirtKey\": \"18\"}\n \"Annabelle.exe\" called \"GetKeyState\" with parameters {\"nVirtKey\": \"17\"}\n \"Annabelle.exe\" called \"GetKeyState\" with parameters {\"nVirtKey\": \"16\"}\n \"Annabelle.exe\" called \"GetKeyState\" with parameters {\"nVirtKey\": \"91\"}\n \"Annabelle.exe\" called \"GetKeyState\" with parameters {\"nVirtKey\": \"92\"}\n\n\n\n\n Technical Breakdown:\nGetKeyState \u2192 Windows API function that returns the status of a specified key (pressed or toggled).\nMalware is querying modifier keys and Windows keys which are commonly used in keyboard shortcuts.\nPurpose of This Technique:\nDetect User Activity: Determines if a user is actively interacting with the system.\nMonitor Security Shortcuts: ALT, CTRL, SHIFT, and Windows keys are used in task switching or system management shortcuts (e.g., Ctrl+Alt+Del, Windows+R).\nAnti-Analysis / Anti-VM Behavior: Some malware monitors these keys to detect if it is being run in a sandbox or virtual environment used by analysts.\nImpact:\nMay track or log user activity.\nCan potentially block or interfere with key combinations used for malware termination or analysis.\nSupports stealthy operation by avoiding detection when the user is actively investigating.\nCalls an API typically used to get handle of currently active window Tool(API Monitor)\nDetails\n\"Annabelle.exe\" called \"GetActiveWindow\" (UID: 00000000-00006932)\nDetails\n\"Annabelle.exe\" called \"RtlGetNtProductType\" with parameter 01000000 (UID: 00000000-00006932)\nDetails\n\"Annabelle.exe\" called \"GetVersionExA\" with parameter 940000000600000002000000f0230000020000000000000000000000000000000000000000000000000000000000000000006f00000000000600000699b90000d08f792995020000f0a778299502000072006b00360034005c00760034002e0030002e00330030003300310039005c006d00730063006f007200650065002e0064006c006c000000000000000000000000000000 (UID: 00000000-00006932)\n \"Annabelle.exe\" called \"GetVersionExA\" with parameter 940000000600000002000000f023000002000000000000000000000000000000237184e5ab5b000004000000000000000000e74ffe7f000001000000000000000100000000000000000000000000000024a9bfe396000000be5a8f5bfe7f00003037e74ffe7f00000000000000000000b08e8f5bfe7f000000000000000000000100000000000000d132e74ffe7f00000000885b (UID: 00000000-00006932)\n \"Annabelle.exe\" called \"GetVersionExA\" with parameter 940000000600000002000000f02300000200000000000000be5a8f5bfe7f000000002251fe7f000000000000000000000000000000000000883f2351fe7f00000001000000000000f0987b5cfe7f0000000100000000000000010000000000000000000000000000803f2351fe7f00000100000000000000bf102251fe7f00000000000000000000803f2351fe7f000000000000 (UID: 00000000-00006932)\nDetails\n\"Annabelle.exe\" called \"LookupAccountSidW\" with param Name SYSTEM (UID: 00000000-00006932)\nDetails\n\"Annabelle.exe\" called \"GetLocaleInfoW\" with parameter \"9\" - (UID: 00000000-00006932)\n \"Annabelle.exe\" called \"GetLocaleInfoW\" with parameter \"1033\" - (UID: 00000000-00006932)\nDetails\nFound reference to API \"GetSystemTimeAsFileTime\" (Indicator: \"GetSystemTimeAsFileTime\"; Source: \"00000000-00006932.00000001.68929.3A002000.00000002.mdmp, 00000000-00006932.00000001.68929.3B468000.00000002.mdmp\")\n Found reference to API \"SystemTimeToFileTime\" (Indicator: \"SystemTimeToFileTime\"; Source: \"00000000-00006932.00000001.68929.3B468000.00000002.mdmp\")\nTechnical Breakdown:\nThese API calls allow malware to profile the host system, including OS type, build version, user privileges, locale, and current user activity.\nTiming-related APIs (GetSystemTimeAsFileTime, SystemTimeToFileTime) may be used to schedule actions or evade detection by delaying execution.\nLookupAccountSidW ensures the malware knows it is running with high privileges (SYSTEM) for maximum impact.\nPurpose of This Technique:\nEnvironment Reconnaissance: Gathers system details to determine the best way to execute payloads safely and effectively.\nPrivilege Verification: Checks for SYSTEM-level access before performing critical actions.\nUser Awareness Detection: By monitoring the active window and locale, malware may avoid detection or reduce user suspicion.\nTiming/Stealth: System time APIs can support stealthy execution or evade sandbox analysis.\nImpact:\nMalware adapts its behavior based on system type, locale, and user activity.\nCan ensure maximum persistence and avoid crashing or alerting the user.\nSupports stealthy operations and effective targeting.\nNetwork\nDNS Contact\nDuring execution, the malware establishes outbound connections to a series of IP addresses, likely for command-and-control (C2) communication, payload retrieval, or exfiltration. Analysis of the provided indicators reveals seven unique IPs, predominantly associated with legitimate cloud infrastructure, suggesting possible abuse of compromised or misconfigured services rather than dedicated malicious servers. Detections are low overall (six with zero reports, one with a single detection), but two IPs show minor abuse flags that warrant monitoring.\nKey observations:\nGeographic Distribution: Primarily U.S.-based (five IPs), with one in Ireland (IE) and two in undefined multicast ranges (-).\nAutonomous Systems (ASNs): Dominated by Microsoft (AS8075), with outliers in Cisco OpenDNS (AS36692), Microsoft again (AS8068), and unassigned multicast.\nPotential Indicators of Compromise: The single-detection IPs (204.79.197.203 and 224.0.0.252) align with known patterns\u2014 the former tied to Microsoft Edge/ MSN hosting with recent abuse reports for spam or scanning, while the latter is a standard Windows multicast endpoint for local name resolution, often flagged erroneously in network logs.\nIP Contacted\nIn addition to IP-based communications, Annabelle attempts DNS queries to 20 reverse-lookup domains under the in-addr.arpa zone. These are not traditional registrable domains but authoritative zones managed by ARIN/RIPE for reverse DNS (PTR) resolution, converting IPs to hostnames. All entries show zero detections, no creation dates, and no registrars\u2014consistent with their infrastructural nature. This behavior suggests reconnaissance: the malware may enumerate local or remote networks by querying reverse records, potentially to map victims or evade detection via legitimate DNS traffic.\nThe queried IPs (derived from reversing the octet notation, e.g., 106.89.54.20.in-addr.arpa \u2192 20.54.89.106) appear randomized or generated, spanning global ranges without obvious patterns. No WHOIS or threat intel links them to known C2 infrastructure.\nForensics of Annabelle\nDetailed Forensic Analysis Report on Annabella.exe\n1. Executive Summary\nOverview\n On September 22, 2025, the ransomware Annabella.exe was executed in a controlled Windows 10 Professional x64 sandbox. The sample displayed aggressive ransomware behavior: multi-stage payload deployment, registry and service persistence, defense evasion, deletion of shadow copies, and forced system reboot. Network captures showed outbound connections to multiple legitimate Microsoft and Google infrastructure IPs, but no dedicated command-and-control server was confirmed during this run. Encryption of user files and ransom-note creation were verified.\nDetection Details\nDetection Date: September 22, 2025\n\nDetection Method: Behavioral sandbox analysis, process monitoring, registry differential analysis, and full packet capture\n\nVerdict: Malicious ransomware\u2014encryption, shadow copy deletion, and system-service persistence confirmed\n\nSystems Impacted\nOne isolated Windows 10 Professional 64-bit virtual machine (analysis sandbox)\n\nUser- and system-level privileges compromised\n\nInitial Observations\nImmediate registry edits to disable Windows Defender, Task Manager, and Run utilities\n\nAutorun keys added for persistence\n\nShadow copies deleted to block recovery\n\nMultiple encrypted \u201c.ANNABELLE\u201d payload files created in user directories\n\nOutbound connections to Microsoft/Google/GitHub IP ranges observed\n\n2. Objectives\nSecure and verify disk and memory images of the infected system\n\nIdentify the Annabella.exe primary payload and all dropped artifacts\n\nDetermine persistence and defense-evasion mechanisms\n\nReconstruct the execution chain and infection timeline\n\nAssess network-exposure risks and lateral-movement attempts\n\nProvide definitive indicators of compromise (IOCs) and actionable remediation steps\n\n3. Environment Details\n4. Forensic Methodology: Tests and Actions\nTest 1 \u2013 Digital Evidence Acquisition\nAction: Created verified E01 disk image and full RAM dump\n\nResult: MD5/SHA1 hashes matched, ensuring evidence integrity\n\nTest 2 \u2013 Registry & Persistence Analysis\nTools: Regshot, Registry Explorer\n\nFindings:\n\nAutorun keys at HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\n\nModified keys disabling Windows Defender real-time protection\n\nDisabled Task Manager and Run commands\n\nUAC settings altered\n\nImage File Execution Options modified to intercept key executables\n\nTest 3 \u2013 Artifact & Execution Chain Analysis\nProcess Lineage:\n\n explorer.exe \u2192 Annabella.exe \u2192 Windows service process \u2192 system process injections\nCommands Executed:\n\nvssadmin delete shadows /all /quiet (delete shadow copies)\n\nnetsh advfirewall set allprofiles state off (disable firewall)\n\nshutdown.exe -r -t 00 -f (force reboot)\n\nTest 4 \u2013 Network & Propagation\nObservation: Multiple outbound HTTP connections to Microsoft, Google, and GitHub infrastructure (likely for time sync or telemetry)\n\nResult: No dedicated C2 server identified in this controlled run\n\nTest 5 \u2013 Timeline Construction\n10:17 \u2013 Annabella.exe executed with auto-elevated privileges\n\n10:18 \u2013 Registry edits applied (Defender disabled, autorun set)\n\n10:19 \u2013 Shadow copies deleted via vssadmin\n\n10:20 \u2013 Malicious \u201c.ANNABELLE\u201d files dropped in user directories\n\n10:22 \u2013 Firewall disabled and system reboot initiated\n\n10:23 \u2013 System restarted with encrypted files and ransom note displayed\n\n5. Technical Results and Deep Dive\nCommand & Persistence Behaviors\nKey Artifacts & IOCs\n6. Infection Timeline\n7. Recovery and Countermeasures\nImmediate Containment: Disconnect affected hosts; block outbound traffic to known malicious IPs.\n\nRemoval: Terminate malicious processes, delete dropped files, restore registry settings, and remove Windows service entries.\n\nRestoration: Recover from offline, verified backups (shadow copies are destroyed).\n\nNetwork Actions: Reset passwords and segment network to prevent lateral movement.\n\nMonitoring: Deploy EDR/NIDS rules to detect similar registry edits and vssadmin usage.\n\n8. Recommendations (Action Items)\nIsolate and re-image infected systems if backups are unavailable.\n\nPatch all Windows endpoints; disable unnecessary SMB and remote-management services.\n\nBlock known Annabella hashes and IOCs at email, endpoint, and gateway layers.\n\nEnforce least-privilege policies and multi-factor authentication.\n\nProvide user training on ransomware awareness and phishing defense.\nIndicator Type | Example | Details\nFile extension | .annabelle | All user-encrypted files\nRansom note | Full-screen Annabelle doll image | Countdown timer, Bitcoin payment demand\nRegistry Key | Various \u201cUpdateBackUp\u201d and autorun | For persistence, disabling UAC\nMBR Overwrite | Custom Annabelle bootloader | Locks boot, full ransom message\nExecutable names | Annabelle.exe, MrsMajor4.0.exe | Multiple variant file names\nProcesses terminated | Security/utility applications | Defender, Chrome, IE, Notepad, etc.\nNetwork activity | HTTP connect to blocked domains | Communications for ransom instructions\nUSB propagation attempt | autorun.inf files | Files copied to removable drives\nTechnique ID | Technique Name | Purpose\nT1059 | Command Execution (PowerShell, vssadmin) | Payload and shadow deletion\nT1547 | Boot/Logon Autostart (Registry Run Keys) | Persistence\nT1204 | User Execution (Malicious File) | Initial Access\nT1486 | Data Encrypted for Impact | Ransomware\nT1078 | Valid Accounts for Privilege Escalation | Escalate and disable defenses\nT1566 | Phishing / Drive-by Download | Initial Access\nVirtual Key (nVirtKey) | Key Name | Purpose\n18 | ALT | Checks if the ALT key is pressed.\n17 | CTRL | Checks if the CTRL key is pressed.\n16 | SHIFT | Checks if the SHIFT key is pressed.\n91 | Left Windows Key | Checks if the left Windows key is pressed.\n92 | Right Windows Key | Checks if the right Windows key is pressed.\nAPI Call | Parameters | Purpose\nGetActiveWindow | None | Retrieves the handle of the currently active window to detect user activity.\nRtlGetNtProductType | 1000000 | Determines the edition of Windows (Workstation, Server, Domain Controller) to adapt malware behavior.\nGetVersionExA | Detailed version structures | Collects detailed OS version and build information to profile the target system.\nLookupAccountSidW | Name = SYSTEM | Retrieves account information for the SYSTEM user, potentially to verify privileges.\nGetLocaleInfoW | 9 and 1033 | Collects locale information (e.g., language, regional settings) to adapt malware behavior or evade detection.\nParameter | Detail\nOS | Windows 10 Pro x64 (build 19044)\nHost Name | COMPROMISED-ANNA\nHardware | Intel Core i5, 16 GB RAM, 512 GB SSD\nUsers | Administrator, UserProfile\nNetwork | Local subnet with SMB shares (no proxy or MITM)\nTools Used | FTK Imager, Magnet RAM Capture, Regshot, Registry Explorer, Plaso, Bulk Extractor, TreeSize Free, Autoruns, Process Explorer, ANY.RUN, Browser History Examiner\nAction/Command | Process | Purpose\nvssadmin delete shadows /all /quiet | vssadmin.exe | Deletes all shadow copies to prevent backup restoration\nnetsh advfirewall set allprofiles state off | netsh.exe | Disables Windows Firewall\nshutdown.exe -r -t 00 -f | shutdown.exe | Forces immediate reboot to finalize payload deployment\nRegistry autorun modifications | Annabella.exe | Ensures execution on every startup\nImage File Execution Options edits | Annabella.exe | Intercepts or disables key security utilities\nExecution as Windows service | services.exe | Maintains stealthy persistence\nType | Value / Location\nExecutable Hashes | MD5: 778FDB83312D9B3655A3C97FD9284066 \u2022 SHA1: 65385CBFA106972088772AED56B788F9F62633F2 \u2022 SHA256: 65BBA594D0DF88BFE6FBE08642E1644FFFA5F25A2130E62A142C7764325C54F6\nDropped Files | amateurpatient.jpg.ANNABELLE, detailwith.jpg.ANNABELLE, angelesway.rtf.ANNABELLE, speedpass.jpg.ANNABELLE, menwaste.rtf.ANNABELLE, abstractpaypal.rtf.ANNABELLE, wordexecutive.png.ANNABELLE, Save1.txt (possible ransom note)\nRegistry Keys | HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run (auto-launch)\nHKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender (disable real-time protection)\nImage File Execution Options modifications\nProcesses | Annabella.exe, vssadmin.exe, netsh.exe, shutdown.exe, services.exe, injected explorer.exe threads\nNetwork Indicators | Outbound connections to: 150.171.28.11, 184.30.131.245, 20.190.159.68, 40.126.31.71, 23.32.238.107, 142.250.186.35, 185.199.110.133, 52.165.164.15\nTime | Event\n10:17 | Annabella.exe launched with elevated privileges\n10:18 | Registry modifications disable Defender, Task Manager, and enable autorun\n10:19 | Shadow copies deleted (vssadmin delete shadows /all /quiet)\n10:20 | Encrypted \u201c.ANNABELLE\u201d files dropped\n10:22 | Firewall disabled; forced reboot initiated\n10:23 | System reboots with ransom note displayed"
+  }
+}

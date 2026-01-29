@@ -1,0 +1,117 @@
+﻿[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+node.exe : 
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" "C:\U
+sers\soham\AppData\Roaming\ 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (:Stri  
+  ng) [], RemoteException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+A PostCSS plugin did not 
+pass the `from` option to 
+`postcss.parse`. This may 
+cause imported assets to be 
+incorrectly transformed. If 
+you've recently added a 
+PostCSS plugin that raised 
+this warning, please 
+contact the package author 
+to fix the issue.
+[32mΓ£ô[39m 2122 modules transformed.
+[31mx[39m Build failed in 
+4.51s
+[31merror during build:
+[31mclient/src/components/c
+yber/flow-drilldown/Executio
+nFlowDrilldown.tsx (6:9): 
+"EvidenceDetailPanel" is 
+not exported by "client/src/
+components/cyber/flow-drilld
+own/EvidenceDetailPanel.tsx"
+, imported by "client/src/co
+mponents/cyber/flow-drilldow
+n/ExecutionFlowDrilldown.tsx
+".[31m
+file: [36mD:/Soham/Engineer
+ing/Deepcytes/Malwiki-main/c
+lient/src/components/cyber/f
+low-drilldown/ExecutionFlowD
+rilldown.tsx:6:9[31m
+[33m
+4: import { 
+ArtifactCarousel } from 
+"./ArtifactCarousel";
+5: import { 
+EvidenceHighlighter } from 
+"./EvidenceHighlighter";
+6: import { 
+EvidenceDetailPanel } from 
+"./EvidenceDetailPanel";
+            ^
+7: import { DeepDiveSection 
+} from "./DeepDiveSection";
+8: import { FlowHeaderMini 
+} from "./FlowHeaderMini";
+[31m
+    at getRollupError (file:
+///D:/Soham/Engineering/Deep
+cytes/Malwiki-main/node_modu
+les/rollup/dist/es/shared/pa
+rseAst.js:396:41)
+    at error (file:///D:/Soh
+am/Engineering/Deepcytes/Mal
+wiki-main/node_modules/rollu
+p/dist/es/shared/parseAst.js
+:392:42)
+    at Module.error (file://
+/D:/Soham/Engineering/Deepcy
+tes/Malwiki-main/node_module
+s/rollup/dist/es/shared/node
+-entry.js:15588:16)
+    at Module.traceVariable 
+(file:///D:/Soham/Engineerin
+g/Deepcytes/Malwiki-main/nod
+e_modules/rollup/dist/es/sha
+red/node-entry.js:16037:29)
+    at 
+ModuleScope.findVariable (fi
+le:///D:/Soham/Engineering/D
+eepcytes/Malwiki-main/node_m
+odules/rollup/dist/es/shared
+/node-entry.js:13820:39)
+    at ReturnValueScope.find
+Variable (file:///D:/Soham/E
+ngineering/Deepcytes/Malwiki
+-main/node_modules/rollup/di
+st/es/shared/node-entry.js:5
+283:38)
+    at FunctionBodyScope.fin
+dVariable (file:///D:/Soham/
+Engineering/Deepcytes/Malwik
+i-main/node_modules/rollup/d
+ist/es/shared/node-entry.js:
+5283:38)
+    at Identifier.bind (file
+:///D:/Soham/Engineering/Dee
+pcytes/Malwiki-main/node_mod
+ules/rollup/dist/es/shared/n
+ode-entry.js:5066:40)
+    at CallExpression.bind (
+file:///D:/Soham/Engineering
+/Deepcytes/Malwiki-main/node
+_modules/rollup/dist/es/shar
+ed/node-entry.js:2649:28)
+    at CallExpression.bind (
+file:///D:/Soham/Engineering
+/Deepcytes/Malwiki-main/node
+_modules/rollup/dist/es/shar
+ed/node-entry.js:11284:15)[
+39m
